@@ -1,18 +1,17 @@
 {
-  "generated": "2026-11-28 21:24:18 UTC",
-  "total": 2992,
-  "live": 943,
-  "dead": 2049,
-  "success_rate": 31.52,
-  "avg_latency": 4.283,
+  "generated": "2026-11-29 02:38:56 UTC",
+  "total": 2564,
+  "live": 799,
+  "dead": 1765,
+  "success_rate": 31.16,
+  "avg_latency": 4.232,
   "by_protocol": {
-    "http": 943
+    "http": 799
   },
   "by_country": {
-    "unknown": 942,
-    "US": 1
+    "unknown": 799
   },
   "by_anonymity": {
-    "unknown": 943
+    "unknown": 799
   }
 }
