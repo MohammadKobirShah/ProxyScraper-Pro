@@ -156,13 +156,13 @@ python src/validator.py proxies.txt --protocol http --timeout 8
 
 | Metric | Value |
 |--------|-------|
-| ✅ Alive Proxies | **1,174** |
-| 🌐 HTTP | 453 |
-| 🔒 HTTPS | 30 |
-| 🧦 SOCKS4 | 290 |
-| 🧦 SOCKS5 | 401 |
-| ⚡ Avg Speed | 3371ms |
-| 🕐 Last Updated | 2026-12-09 04:08 UTC |
+| ✅ Alive Proxies | **1,329** |
+| 🌐 HTTP | 514 |
+| 🔒 HTTPS | 42 |
+| 🧦 SOCKS4 | 311 |
+| 🧦 SOCKS5 | 462 |
+| ⚡ Avg Speed | 3562ms |
+| 🕐 Last Updated | 2026-12-09 20:59 UTC |
 
 <!-- PROXY-STATS-END -->
 
